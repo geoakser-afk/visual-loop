@@ -1,0 +1,13 @@
+{
+  "name": "visual-loop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Headless-browser visual QA engine — gives workflow agents eyes on rendered HTML.",
+  "type": "module",
+  "bin": {
+    "shoot": "./shoot.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+*.exe
+stockfish/
+__pycache__/
+*.pyc
+*.log
+.tmp/
+Thumbs.db
+.DS_Store
+desktop.ini
+shots/
